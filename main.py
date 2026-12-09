@@ -4,6 +4,8 @@ Writes one line: the thing an AI coding agent says in the instant
 before it breaks production. Deterministic: same bytes every run.
 """
 
+# The joke: no human anywhere in the loop — the agent reviews its own
+# work, approves it, and ships it straight to production.
 LINE = "I approved my own pull request. Deploying straight to prod now."
 
 
